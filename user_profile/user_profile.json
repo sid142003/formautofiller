@@ -1,0 +1,14 @@
+{
+  "name": "Siddhant Kumar",
+  "email": "siddhant@email.com",
+  "phone": "+91XXXXXXXXXX",
+  "location": "USA",
+  "experience_years": 2,
+  "skills": ["Python", "Node.js", "React", "AI Automation"],
+  "education": "B.Tech in Computer Science",
+  "resume_path": "data/Siddhant_Kumar_Resume.pdf",
+  "linkedin": "https://linkedin.com/in/xxxx",
+  "github": "https://github.com/xxxx",
+  "work_authorization": "Yes",
+  "sponsorship_needed": "No"
+}
